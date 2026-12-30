@@ -1,0 +1,22 @@
+{
+  "bicicletas": [
+    { "id": "URB-400", "nombre": "Urbana 400", "uso": "ciudad", "precio": 949000, "stock": 2, "autonomia_km": 60 },
+    { "id": "PLE-300", "nombre": "Plegable 300", "uso": "ciudad", "precio": 699000, "stock": 0, "autonomia_km": 40 },
+    { "id": "SEN-600", "nombre": "Sendero 600", "uso": "cerro", "precio": 1290000, "stock": 3, "autonomia_km": 80 },
+    { "id": "CAR-750", "nombre": "Carga 750", "uso": "reparto", "precio": 1690000, "stock": 1, "autonomia_km": 90 }
+  ],
+  "anuncios": [
+    { "id": "urbana-verano", "bicicleta_id": "URB-400", "precio_publicado": 890000 },
+    { "id": "sendero-enero", "bicicleta_id": "SEN-600", "precio_publicado": 1290000 }
+  ],
+  "horarios": [
+    { "id": "JUE-17", "texto": "jueves a las 17:00", "libre": 1 },
+    { "id": "JUE-18", "texto": "jueves a las 18:00", "libre": 0 },
+    { "id": "SAB-11", "texto": "sábado a las 11:00", "libre": 1 }
+  ],
+  "financiamiento": { "pie_minimo": 0.2, "tasa_mensual": 0.019, "plazos": [6, 12, 24] },
+  "retoma": [
+    { "desde": 2024, "hasta": 2026, "retoma_minima": 180000, "retoma_maxima": 260000 },
+    { "desde": 2022, "hasta": 2023, "retoma_minima": 110000, "retoma_maxima": 180000 }
+  ]
+}

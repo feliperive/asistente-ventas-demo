@@ -1,0 +1,16 @@
+{
+  "name": "asistente-ventas-demo",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Demo de un asistente que atiende a quienes llegan desde un anuncio, los califica y los deja listos para el vendedor. Tienda y datos inventados.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "demo": "node --disable-warning=ExperimentalWarning src/demo.js",
+    "chat": "node --disable-warning=ExperimentalWarning src/chat.js",
+    "evaluar": "node --disable-warning=ExperimentalWarning evaluacion/evaluar.js",
+    "imagen": "node --disable-warning=ExperimentalWarning src/imagen.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "dependencies": { "@anthropic-ai/sdk": "^1.25.0" }
+}
